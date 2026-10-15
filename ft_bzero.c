@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 10:18:22 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/14 21:35:04 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/15 15:21:14 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,13 +16,13 @@
 void	ft_bzero(void *s, size_t n)
 {
 	size_t	i;
-	char	*p;
+	unsigned char	*p;
 
-	p = (char *)s;
+	p = (unsigned char *)s;
 	i = 0;
 	while (i < n)
 	{
-		p[i] = '0';
+		p[i] = 0;
 		i++;
 	}
 }

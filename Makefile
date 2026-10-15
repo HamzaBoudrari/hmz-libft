@@ -17,10 +17,12 @@ SRCS = ft_atoi.c \
 	ft_strlen.c \
 	ft_tolower.c \
 	ft_toupper.c \
+	main.c
 
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
+	@$(CC) $(CFLAGS) $(NAME)
 
 $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
