@@ -11,14 +11,16 @@ finished function :
 	• tolower //
 	• strlcpy //
 	• strlcat //
+	• memset //
+	• memcpy //
+	• memcmp //
 }
 
 
 in progresse(...!) :
 {
-	• memset ...
-	• memcpy ...
 	• memmove ...
+	• memchr ...
 	• atoi ...
 	• strdup ...
 }
@@ -30,8 +32,6 @@ no idea about !? :
 	• strchr
 	• strrchr
 	• strncmp
-	• memchr
-	• memcmp
 	• strnstr
 	• calloc
 }

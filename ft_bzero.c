@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hboudrar <hboudrar@student.42.fr>          +#+  +:+       +#+        */
+/*   By: haboudra <haboudra@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 10:18:22 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/15 21:27:55 by hboudrar         ###   ########.fr       */
+/*   Updated: 2026/10/16 09:04:42 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include "libft.h"
+#include "libft.h"
 #include <stdio.h>
 
 void	ft_bzero(void *s, size_t n)

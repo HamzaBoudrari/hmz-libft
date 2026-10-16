@@ -25,12 +25,20 @@ int	main(void)
 			/* --- memcpy --- */
 	char	dcpy[20];
 	char	scpy[]= "hello World!";
-	ft_memcpy(dcpy, scpy, 5);
+	ft_memcpy(dcpy, scpy, 12);
 	printf("%s\n", dcpy);
 			/* --- memset --- */
-	// char set[]= "hamza";
-	// char c = 'c';
-	// ft_memset(set, c, 3);
-	// printf("%s\n", set);
+	char set[]= "hamza";
+	char c = 'c';
+	ft_memset(set, c, 5);
+	printf("%s\n", set);
+			/* --- memcmp --- */
+	char s1[]= "hamza";
+	char s2[]= "hamza";
+	printf("%d \n", ft_memcmp(s1, s2, 5));
+			/* --- memmove --- */
+	char dmov[]= "hamza";
+	ft_memmove(dmov + 1, dmov + 2, 2);
+	printf("%s \n", dmov);
 
 }
