@@ -11,21 +11,26 @@ int	main(void)
 	// printf("%c\n", ft_toupper('h'));
 	// printf("%c\n", ft_tolower('H'));
 			/* --- bzero --- */
-	char	str[5]= "hello";
-	int	arr[] = {12, -8, 55, 199999};
-	ft_bzero(str, 3);
-	ft_bzero(arr, sizeof(int) * 4);
-	printf("%s\n", str);
-	printf("%d %d %d %d\n", arr[0], arr[1], arr[2], arr[3]);
-	// 		/* --- strlcpy + strlcat --- */
-	char	dest[]= "hello";
-	char	src[]= "world!:)";
-	printf("%ld\n",ft_strlcpy(dest, src, 5));
-	printf("%ld\n",ft_strlcat(dest, src, 6));
+	// char	str[5]= "hello";
+	// int	arr[] = {12, -8, 55, 199999};
+	// ft_bzero(str, 3);
+	// ft_bzero(arr, sizeof(int) * 4);
+	// printf("%s\n", str);
+	// printf("%d %d %d %d\n", arr[0], arr[1], arr[2], arr[3]);
+	// // 		/* --- strlcpy + strlcat --- */
+	// char	dest[]= "hello";
+	// char	src[]= "world!:)";
+	// printf("%ld\n",ft_strlcpy(dest, src, 5));
+	// printf("%ld\n",ft_strlcat(dest, src, 6));
 			/* --- memcpy --- */
 	char	dcpy[20];
-	char	scpy[]= "hello";
+	char	scpy[]= "hello World!";
 	ft_memcpy(dcpy, scpy, 5);
 	printf("%s\n", dcpy);
+			/* --- memset --- */
+	// char set[]= "hamza";
+	// char c = 'c';
+	// ft_memset(set, c, 3);
+	// printf("%s\n", set);
 
 }

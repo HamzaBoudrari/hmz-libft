@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: haboudra <haboudra@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hboudrar <hboudrar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 12:33:14 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/15 14:13:43 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/15 20:34:21 by hboudrar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+// #include "libft.h"
 
-void *memmove(void *dest, const void *src, size_t n)
-{
+// void *memmove(void *dest, const void *src, size_t n)
+// {
 	
-}
+// }

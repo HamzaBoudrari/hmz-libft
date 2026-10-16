@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: haboudra <haboudra@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hboudrar <hboudrar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 10:18:22 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/15 15:21:14 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/15 21:27:55 by hboudrar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 
 void	ft_bzero(void *s, size_t n)
 {
-	size_t	i;
+	size_t			i;
 	unsigned char	*p;
 
 	p = (unsigned char *)s;
@@ -26,7 +26,6 @@ void	ft_bzero(void *s, size_t n)
 		i++;
 	}
 }
-
 // int main ()
 //  {
 // 	char str[]= "hello world!";
