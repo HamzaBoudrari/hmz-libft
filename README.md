@@ -6,6 +6,7 @@ finished function :
 	• isascii //
 	• isprint //
 	• strlen //
+	• atoi //
 	• bzero //
 	• toupper //
 	• tolower //
@@ -14,24 +15,23 @@ finished function :
 	• memset //
 	• memcpy //
 	• memcmp //
+	• memmove //
 }
 
 
 in progresse(...!) :
 {
-	• memmove ...
 	• memchr ...
-	• atoi ...
 	• strdup ...
+	• strchr ...
+	• strrchr ...
+	• strncmp ...
+	• strnstr ...
 }
 
 
 
 no idea about !? :
 {
-	• strchr
-	• strrchr
-	• strncmp
-	• strnstr
 	• calloc
 }

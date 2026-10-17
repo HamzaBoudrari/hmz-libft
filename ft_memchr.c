@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hboudrar <hboudrar@student.42.fr>          +#+  +:+       +#+        */
+/*   By: haboudra <haboudra@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 11:38:16 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/15 20:34:33 by hboudrar         ###   ########.fr       */
+/*   Updated: 2026/10/17 13:13:14 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include "libft.h"
+#include "libft.h"
 
-// void *memchr(const void *s, int c, size_t n)
-// {
+void *memchr(const void *s, int c, size_t n)
+{
 	
-// }
+}
