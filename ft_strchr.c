@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 14:29:05 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/17 14:33:03 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/18 11:58:59 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,10 +24,10 @@
 int main() {
     char str[] = "GeeksforGeeks";
 
-    char *ptr = strchr(str, 'f');
+    char *ptr = strchr(str, 's');
 
     if (ptr != NULL)
-        printf("Character found at position: %ld\n", ptr - str);
+        printf("Character found at position: %c\n", str);
     else
         printf("Character not found\n");
 

@@ -38,11 +38,18 @@ int	main(void)
 	// char s2[]= "hamza";
 	// printf("%d \n", ft_memcmp(s1, s2, 5));
 	// 		/* --- memmove --- */
-	char dmov[]= "hamza";
-	char smov[]= "ayoub";
-	ft_memmove(dmov,smov , 2);
-	printf("%s \n", dmov);
+	// char dmov[]= "hamza";
+	// char smov[]= "ayoub";
+	// ft_memmove(dmov,smov , 2);
+	// printf("%s \n", dmov);
 	// 		/* --- memchr --- */
-	
+	char *result;
+	char s[]= "hamza";
+	result = ft_memchr(s, 'm', 5);
+	printf("%p \n", ft_memchr(s, 'm', 5));
+	if (result != NULL)
+		printf("%c\n", *result);
+	// 		/* --- strchr --- */
+		
 
 }
