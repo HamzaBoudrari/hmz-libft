@@ -11,45 +11,53 @@ int	main(void)
 	// printf("%c\n", ft_toupper('h'));
 	// printf("%c\n", ft_tolower('H'));
 	// printf("%d \n", ft_atoi("     -1a23acd"));
-			/* --- bzero --- */
+	// printf("%d \n", ft_atoi("     -1a23acd"));
+							/* --- bzero --- */
 	// char	str[5]= "hello";
 	// int	arr[] = {12, -8, 55, 199999};
 	// ft_bzero(str, 3);
 	// ft_bzero(arr, sizeof(int) * 4);
 	// printf("%s\n", str);
 	// printf("%d %d %d %d\n", arr[0], arr[1], arr[2], arr[3]);
-	// // 		/* --- strlcpy + strlcat --- */
+	// // 				/* --- strlcpy + strlcat --- */
 	// char	dest[]= "hello";
 	// char	src[]= "world!:)";
 	// printf("%ld\n",ft_strlcpy(dest, src, 5));
 	// printf("%ld\n",ft_strlcat(dest, src, 6));
-			/* --- memcpy --- */
+							/* --- memcpy --- */
 	// char	dcpy[20];
 	// char	scpy[]= "hello World!";
 	// ft_memcpy(dcpy, scpy, 12);
 	// printf("%s\n", dcpy);
-	// 		/* --- memset --- */
+	// 						/* --- memset --- */
 	// char set[]= "hamza";
 	// char c = 'c';
 	// ft_memset(set, c, 5);
 	// printf("%s\n", set);
-	// 		/* --- memcmp --- */
+	// 						/* --- memcmp --- */
 	// char s1[]= "hamza";
 	// char s2[]= "hamza";
 	// printf("%d \n", ft_memcmp(s1, s2, 5));
-	// 		/* --- memmove --- */
+	// 						/* --- memmove --- */
 	// char dmov[]= "hamza";
 	// char smov[]= "ayoub";
 	// ft_memmove(dmov,smov , 2);
 	// printf("%s \n", dmov);
-	// 		/* --- memchr --- */
-	char *result;
-	char s[]= "hamza";
-	result = ft_memchr(s, 'm', 5);
-	printf("%p \n", ft_memchr(s, 'm', 5));
-	if (result != NULL)
-		printf("%c\n", *result);
-	// 		/* --- strchr --- */
+	// 						/* --- memchr --- */
+	// char *result;
+	// char s[]= "hamza";
+	// result = ft_memchr(s, 'a', 5);
+	// printf("%s \n", result);
+	// 						/* --- strchr + strrchr --- */
+	// char *tr = "bananas";
+	// char *res = ft_strchr(tr, 'a');
+	// char *rus = ft_strrchr(tr, '\0');
+	// printf("%s\n", res);
+	// printf("%s\n", rus);
+
+	// 						/* --- strncmp--- */
+	printf("%d\n", ft_strncmp("abc", "abd", 0));
+
 		
 
 }

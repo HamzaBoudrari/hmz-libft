@@ -16,23 +16,50 @@ finished function :
 	• memcpy //
 	• memcmp //
 	• memmove //
+	• memchr //
+	• strchr //
+	• strrchr //
+	• strncmp //
 }
 
 in progresse(...!) :
 {
-	• memchr ...
 	• strdup ...
-	• strchr ...
-	• strrchr ...
-	• strncmp ...
 	• strnstr ...
+	• strjoin ...
 }
 
 no idea about !? :
 {
 	• calloc
+	• ft_substr
+	•
 }
 
 all functions rule : 
+                         --- mem fct ---
 - ft_memchr ---> Think of ft_memchr as a search function. You give it a block of memory, a character to find, and the number of bytes to check.
+- mem functions: you tell them when to stop (size_t n)
+- mem → you control the boundary
+
+
+                         --- str fct ---
 - ft_strchr ---> strchr searches for a specific character inside a string and returns a pointer to the first occurrence of that character.
+- str functions: the '\0' tells them when to stop
+- str → the null terminator controls the boundary
+
+
+
+- How Strings Live in Memory (The Real Picture):
+When you write char (*s = "Hello");, this is what actually exists in memory:
+
+Index:    0     1     2     3     4     5
+Char:    'H'   'e'   'l'   'l'   'o'  '\0'
+Hex:     0x48  0x65  0x6C  0x6C  0x6F  0x00
+         ^                              ^
+         s points here          STOP SIGNAL
+
+some important Questios :
+
+ --> Why int c and not char c?
+- Same reason as memset. Historical C ABI — char gets promoted to int in function calls. You cast it back to (char)c for the comparison to avoid sign issues with characters above 127.

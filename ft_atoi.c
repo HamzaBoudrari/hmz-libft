@@ -6,17 +6,17 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 10:19:28 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/18 19:02:33 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/18 22:36:31 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_atoi(char *str)
+int	ft_atoi(char *str)
 {
 	int	i;
-	int s;
-	int r;
+	int	s;
+	int	r;
 
 	i = 0;
 	s = 1;
@@ -28,7 +28,6 @@ int ft_atoi(char *str)
 		if (str[i] == '-')
 			s = -1;
 		i++;
-
 	}
 	while (str[i] >= '0' && str[i] <= '9')
 	{
@@ -36,10 +35,4 @@ int ft_atoi(char *str)
 		i++;
 	}
 	return (r * s);
-}
-
-
-int main(void)
-{
-	printf("%d \n", ft_atoi("     -1a23acd"));
 }
