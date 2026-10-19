@@ -20,20 +20,30 @@ finished function :
 	• strchr //
 	• strrchr //
 	• strncmp //
+	• strnstr //
+	• strdup //
 }
 
 in progresse(...!) :
 {
-	• strdup ...
-	• strnstr ...
-	• strjoin ...
+	• calloc ...
+	• ft_substr ...
+	• ft_strjoin ...
+	• ft_strtrim ...
+	• ft_putchar_fd ...
+	• ft_putendl_fd ...
+	• ft_putnbr_fd ...
+	• ft_putstr_fd ...
+
+
+
 }
 
 no idea about !? :
 {
-	• calloc
-	• ft_substr
-	•
+	• ft_split
+	• ft_strmapi
+	• ft_striteri
 }
 
 all functions rule : 

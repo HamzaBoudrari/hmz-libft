@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 12:33:14 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/18 19:03:09 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/19 15:37:12 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 
 	d = (unsigned char *)dest;
 	s = (const unsigned char *)src;
-	if (d < s)
+	if (d >= s)
 	{
 		while (n--)
 		{
@@ -32,7 +32,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 		s += n;
 		while (n--)
 		{
-			*d-- = *s--;
+			*--d = *--s;
 		}
 	}
 	return (dest);

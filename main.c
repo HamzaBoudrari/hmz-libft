@@ -27,7 +27,8 @@ int	main(void)
 							/* --- memcpy --- */
 	// char	dcpy[20];
 	// char	scpy[]= "hello World!";
-	// ft_memcpy(dcpy, scpy, 12);
+	// ft_memcpy(dcpy, scpy, 2);
+	// dcpy[2]= '\0';
 	// printf("%s\n", dcpy);
 	// 						/* --- memset --- */
 	// char set[]= "hamza";
@@ -39,10 +40,10 @@ int	main(void)
 	// char s2[]= "hamza";
 	// printf("%d \n", ft_memcmp(s1, s2, 5));
 	// 						/* --- memmove --- */
-	// char dmov[]= "hamza";
-	// char smov[]= "ayoub";
-	// ft_memmove(dmov,smov , 2);
-	// printf("%s \n", dmov);
+	char dmov[]= "hamza";
+	char smov[]= "ayoub";
+	ft_memmove(dmov,smov , 3);
+	printf("%s \n", dmov);
 	// 						/* --- memchr --- */
 	// char *result;
 	// char s[]= "hamza";
@@ -56,7 +57,18 @@ int	main(void)
 	// printf("%s\n", rus);
 
 	// 						/* --- strncmp--- */
-	printf("%d\n", ft_strncmp("abc", "abd", 0));
+	// printf("%d\n", ft_strncmp("abc", "abd", 0));
+	// 						/* --- strnstr--- */
+	//  printf("%s\n", ft_strnstr("", "",3));
+	// 						/* --- calloc--- */
+	// int *numbers = ft_calloc(5, sizeof(int) * 4);
+	// char *buffer = ft_calloc(5, sizeof(char));
+	// printf("%s\n", buffer);  
+	//  printf("%d\n", numbers[0]);
+	// 						/* --- strdup--- */
+
+
+
 
 		
 

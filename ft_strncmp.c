@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 11:35:58 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/19 01:11:40 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/19 11:00:57 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,4 +25,3 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return (0);
 }
- li	

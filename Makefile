@@ -23,12 +23,16 @@ SRCS = ft_atoi.c \
 	ft_strchr.c \
 	ft_strrchr.c \
 	ft_strncmp.c \
+	ft_strnstr.c \
+	ft_strdup.c \
+	ft_calloc.c \
+	ft_putchar_fd.c \
 	main.c
 
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
-	@$(CC) $(CFLAGS) $(NAME)
+# 	@$(CC) $(CFLAGS) $(NAME)
 
 $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)

@@ -6,7 +6,13 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 19:01:56 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/18 19:01:57 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/19 09:23:52 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
+char	*ft_substr(char const *s, unsigned int start, size_t len)
+{
+	
+}
