@@ -40,10 +40,10 @@ int	main(void)
 	// char s2[]= "hamza";
 	// printf("%d \n", ft_memcmp(s1, s2, 5));
 	// 						/* --- memmove --- */
-	char dmov[]= "hamza";
-	char smov[]= "ayoub";
-	ft_memmove(dmov,smov , 3);
-	printf("%s \n", dmov);
+	// char dmov[]= "hamza";
+	// char smov[]= "ayoub";
+	// ft_memmove(dmov,smov , 3);
+	// printf("%s \n", dmov);
 	// 						/* --- memchr --- */
 	// char *result;
 	// char s[]= "hamza";
@@ -66,10 +66,6 @@ int	main(void)
 	// printf("%s\n", buffer);  
 	//  printf("%d\n", numbers[0]);
 	// 						/* --- strdup--- */
-
-
-
-
 		
 
 }

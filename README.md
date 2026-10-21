@@ -22,21 +22,18 @@ finished function :
 	• strncmp //
 	• strnstr //
 	• strdup //
+	• calloc //
+	• ft_putchar_fd //
+	• ft_putendl_fd //
+	• ft_putnbr_fd //
+	• ft_putstr_fd //
 }
 
 in progresse(...!) :
 {
-	• calloc ...
 	• ft_substr ...
 	• ft_strjoin ...
 	• ft_strtrim ...
-	• ft_putchar_fd ...
-	• ft_putendl_fd ...
-	• ft_putnbr_fd ...
-	• ft_putstr_fd ...
-
-
-
 }
 
 no idea about !? :
@@ -47,6 +44,7 @@ no idea about !? :
 }
 
 all functions rule : 
+
                          --- mem fct ---
 - ft_memchr ---> Think of ft_memchr as a search function. You give it a block of memory, a character to find, and the number of bytes to check.
 - mem functions: you tell them when to stop (size_t n)
@@ -58,7 +56,10 @@ all functions rule :
 - str functions: the '\0' tells them when to stop
 - str → the null terminator controls the boundary
 
-
+                         --- substr + strtrim ---
+- ft_substr asks: "Which part of the string do you want?".
+- ft_strtrim asks: "Which characters should I remove from the
+  two ends?"
 
 - How Strings Live in Memory (The Real Picture):
 When you write char (*s = "Hello");, this is what actually exists in memory:
@@ -68,6 +69,13 @@ Char:    'H'   'e'   'l'   'l'   'o'  '\0'
 Hex:     0x48  0x65  0x6C  0x6C  0x6F  0x00
          ^                              ^
          s points here          STOP SIGNAL
+
+
+- malloc  → when you're immediately overwriting the memory
+  anyway (strcpy, memcpy)no point zeroing if you're filling it right away.
+
+- calloc  → when you need guaranteed zeros (arrays, structs,
+ buffers) when you want safety against overflow in the multiplication.
 
 some important Questios :
 
