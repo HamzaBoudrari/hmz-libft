@@ -88,6 +88,8 @@ Hex:     0x48  0x65  0x6C  0x6C  0x6F  0x00
 - calloc  → when you need guaranteed zeros (arrays, structs,
  buffers) when you want safety against overflow in the multiplication.
 
+ - ft_itoa:   means integer to ASCII.
+
 some important Questios :
 
  --> Why int c and not char c?
