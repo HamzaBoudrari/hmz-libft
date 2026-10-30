@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 07:18:52 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/29 12:46:30 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/30 09:50:41 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,12 @@
 # include <stdio.h>
 # include <ctype.h>
 # include <unistd.h>
+
+typedef struct s_list
+{
+	void			*content;
+	struct s_list	*next;
+}	t_list;
 
 int		ft_isalnum(int c);
 int		ft_isalpha(int c);
@@ -52,5 +58,6 @@ char	*ft_itoa(int n);
 void	ft_putchar_fd(char c, int fd);
 void	ft_putstr_fd(char *s, int fd);
 void	ft_putendl_fd(char *s, int fd);
+t_list	*ft_lstnew(void *content);
 
 #endif

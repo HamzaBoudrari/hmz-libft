@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 10:32:36 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/29 13:00:28 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/10/30 08:05:50 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,8 @@ static int	intlen(int n)
 	i = 0;
 	if (n <= 0)
 	{
-		i++;
 		n = -n;
+		i++;
 	}
 	while (n > 0)
 	{
@@ -36,7 +36,7 @@ static char	*intochar(char *str, int n)
 
 	i = intlen(n);
 	str[i] = '\0';
-	if (n < 0)
+	if (n <= 0)
 	{
 		str[0] = '-';
 		n = -n;
@@ -55,17 +55,17 @@ char	*ft_itoa(int n)
 
 	if (n == -2147483648)
 		return (ft_strdup("-2147483648"));
-	// if (n == 0)
-	// 	return (ft_strdup("0"));
+	if (n == 0)
+		return (ft_strdup("0"));
 	str = malloc(sizeof(char) * (intlen(n) + 1));
 	if (!str)
 		return (NULL);
 	return (intochar(str, n));
 }
 
-int main()
-{
-	char * res = ft_itoa(0);
-	printf("%s\n", res);
-	free(res);
-}
+// int main()
+// {
+// 	char * res = ft_itoa(-0);
+// 	printf("%s\n", res);
+// 	free(res);
+// }

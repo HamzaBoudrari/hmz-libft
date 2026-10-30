@@ -81,6 +81,7 @@ Hex:     0x48  0x65  0x6C  0x6C  0x6F  0x00
          ^                              ^
          s points here          STOP SIGNAL
 
+- A void * is a generic object pointer. It can hold the address of different object types.
 
 - malloc  → when you're immediately overwriting the memory
   anyway (strcpy, memcpy)no point zeroing if you're filling it right away.
