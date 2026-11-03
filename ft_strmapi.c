@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 16:08:36 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/31 10:42:19 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/02 17:32:36 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 // char	my_fct(unsigned int i, char c)
 // {
-// 	(void)i;
-// 	(void)c;
-// 	return ('!');
+// 	if (i % 2 != 0)
+// 		return (ft_toupper(c));
+// 	return (c);
 // }
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
@@ -40,7 +40,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 
 // int main()
 // {
-// 	char *res = ft_strmapi("hmz", my_fct);
+// 	char *res = ft_strmapi("hmzbou", my_fct);
 // 	printf("%s\n", res);
 // 	free(res);
 // }

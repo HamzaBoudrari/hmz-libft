@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 10:32:36 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/30 08:05:50 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/02 17:11:24 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ static char	*intochar(char *str, int n)
 
 	i = intlen(n);
 	str[i] = '\0';
-	if (n <= 0)
+	if (n < 0)
 	{
 		str[0] = '-';
 		n = -n;

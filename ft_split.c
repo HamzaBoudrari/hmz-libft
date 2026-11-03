@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 16:17:14 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/31 11:09:02 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/02 18:24:41 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,7 +48,7 @@ static char	*getword(const char *s, char c)
 	return (get);
 }
 
-void	freethis(char **arr)
+static void	freethis(char **arr)
 {
 	size_t	i;
 
@@ -71,13 +71,13 @@ char	**ft_split(char const *s, char c)
 {
 	size_t	i;
 	size_t	j;
-	size_t	n;
 	char	**split;
 
 	i = 0;
 	j = 0;
-	n = countword(s, c);
-	split = malloc(sizeof(*split) * (n + 1));
+	if (!s)
+		return (NULL);
+	split = malloc(sizeof(*split) * (countword(s, c) + 1));
 	if (!split)
 		return (NULL);
 	while (s[i])
@@ -102,7 +102,7 @@ char	**ft_split(char const *s, char c)
 // 	char **res;
 
 // 	i = 0;
-// 	res = ft_split(",h,ello,hmz,w,orld,is,loading", ',');
+// 	res = ft_split("a b c d e", ' ');
 // 	if (!res)
 // 		return (0);
 // 	while (res[i] != NULL)
