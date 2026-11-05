@@ -6,8 +6,50 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 09:00:41 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/30 09:00:52 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/05 15:08:07 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+
+void ft_lstdelone(t_list *lst, void (*del)(void*))
+{
+	if (!lst)
+		return ;
+	del(lst->content);
+	free(lst);
+}
+// void	delete(void* amzz)
+// {
+// 	free(amzz);
+// }
+
+
+// int main()
+// {
+// 	t_list	*node1;
+// 	t_list	*node2;
+// 	t_list	*node3;
+// 	t_list	*node4;
+	
+// 	node1 = malloc(sizeof(t_list));
+// 	node2 = malloc(sizeof(t_list));
+// 	node3 = malloc(sizeof(t_list));
+// 	node4 = malloc(sizeof(t_list));
+
+// 	(*node1).content = "hello";
+// 	node2->content = "12";
+// 	node3->content = "A";
+// 	node4->content = "-9";
+// 	node1->next = node2;
+// 	node2->next = node3;
+// 	node3->next = node4;
+// 	node4->next = NULL;
+	
+// 	// printf("%s\n", (char *)node1->content);
+// 	// printf("%p\n", (char *)node1->next);
+// 	ft_lstdelone(NULL, delete);
+// 	// printf("%p\n", (char *)node1->next);
+// 	// printf("%s\n", (char *)node1->content);
+	
+// }

@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 16:17:14 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/02 18:24:41 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/04 17:16:43 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -102,7 +102,7 @@ char	**ft_split(char const *s, char c)
 // 	char **res;
 
 // 	i = 0;
-// 	res = ft_split("a b c d e", ' ');
+// 	res = ft_split(NULL, ' ');
 // 	if (!res)
 // 		return (0);
 // 	while (res[i] != NULL)
