@@ -6,66 +6,61 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 10:32:36 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/02 17:11:24 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/06 08:35:00 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int	intlen(int n)
+static int	intlen(long n)
 {
 	int	i;
 
-	i = 0;
-	if (n <= 0)
+	i = 1;
+	if (n < 0)
 	{
-		n = -n;
+		n = n * -1;
 		i++;
 	}
-	while (n > 0)
+	while (n >= 10)
 	{
-		n /= 10;
+		n = n / 10;
 		i++;
 	}
 	return (i);
 }
 
-static char	*intochar(char *str, int n)
-{
-	int	i;
-
-	i = intlen(n);
-	str[i] = '\0';
-	if (n < 0)
-	{
-		str[0] = '-';
-		n = -n;
-	}
-	while (n > 0)
-	{
-		str[--i] = (n % 10) + '0';
-		n /= 10;
-	}
-	return (str);
-}
-
 char	*ft_itoa(int n)
 {
 	char	*str;
+	long	i;
+	long	len;
 
-	if (n == -2147483648)
-		return (ft_strdup("-2147483648"));
-	if (n == 0)
-		return (ft_strdup("0"));
-	str = malloc(sizeof(char) * (intlen(n) + 1));
+	i = n;
+	len = intlen(n);
+	str = malloc(sizeof(char) * (len + 1));
 	if (!str)
 		return (NULL);
-	return (intochar(str, n));
+	str[len] = '\0';
+	if (i < 0)
+	{
+		i = -i;
+		str[0] = '-';
+	}
+	len--;
+	while (i >= 10)
+	{
+		str[len] = (i % 10) + '0';
+		i /= 10;
+		len--;
+	}
+	str[len] = i + '0';
+	return (str);
 }
 
 // int main()
 // {
-// 	char * res = ft_itoa(-0);
+// 	char * res = ft_itoa(0);
 // 	printf("%s\n", res);
 // 	free(res);
 // }

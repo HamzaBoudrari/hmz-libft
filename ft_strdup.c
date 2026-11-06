@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 11:37:28 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/03 12:47:22 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/06 18:36:12 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 char	*ft_strdup(const char *s)
 {
-	int		i;
+	size_t	i;
 	char	*dest;
 
 	i = 0;

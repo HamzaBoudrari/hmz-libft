@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 11:37:23 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/19 14:48:32 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/06 07:34:15 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@ void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*p;
 
+	if (size != 0 && nmemb > (size_t) - 1 / size)
+		return (NULL);
 	p = malloc(nmemb * size);
 	if (!p)
 		return (NULL);

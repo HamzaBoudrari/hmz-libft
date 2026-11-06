@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 18:41:26 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/02 16:03:09 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/06 19:00:33 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,6 @@ size_t	ft_strlen(const char *s)
 
 	n = 0;
 	while (s[n] != '\0')
-	{
 		n++;
-	}
 	return (n);
 }

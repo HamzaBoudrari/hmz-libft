@@ -6,13 +6,13 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 10:19:28 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/18 22:36:31 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/06 18:33:18 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_atoi(char *str)
+int	ft_atoi(const char *str)
 {
 	int	i;
 	int	s;
