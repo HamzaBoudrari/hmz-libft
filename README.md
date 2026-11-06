@@ -1,97 +1,112 @@
-finished function :
-{
-	• isalpha //
-	• isdigit //
-	• isalnum //
-	• isascii //
-	• isprint //
-	• strlen //
-	• atoi //
-	• bzero //
-	• toupper //
-	• tolower //
-	• strlcpy //
-	• strlcat //
-	• memset //
-	• memcpy //
-	• memcmp //
-	• memmove //
-	• memchr //
-	• strchr //
-	• strrchr //
-	• strncmp //
-	• strnstr //
-	• strdup //
-	• calloc //
-	• ft_substr //
-	• ft_strjoin //
-	• ft_strtrim //
-	• ft_putchar_fd //
-	• ft_putendl_fd //
-	• ft_putnbr_fd //
-	• ft_putstr_fd //
-}
+*This project has been created as part of the 42 curriculum by haboudra.*
 
-in progresse(...!) :
-{
-	• ft_split ...
-	• ft_itoa ...
-	• ft_strmapi ...
-	• ft_striteri ...
+# Libft
 
-}
+## Description
 
-no idea about !? :
-{
-	• ft_lstnew
-	• ft_lstadd_front
-	• ft_lstsize
-	• ft_lstlast
-	• ft_lstadd_back
-	• ft_lstdelone
-	• ft_lstclear
-	• ft_lstiter
-	• ft_lstmap
-}
+Libft is my first C library. I rebuilt functions from the standard C library to see how they really work, and linked list functions that I'll reuse in my next 42 projects. It compiles into `libft.a`.
 
-all functions rule : 
+## Instructions
 
-                         --- mem fct ---
-- ft_memchr ---> Think of ft_memchr as a search function. You give it a block of memory, a character to find, and the number of bytes to check.
-- mem functions: you tell them when to stop (size_t n)
-- mem → you control the boundary
+```sh
+make          # build libft.a
+make clean    # remove the .o files
+make fclean   # remove the .o files and libft.a
+make re       # rebuild everything
+```
 
+To use it:
 
-                         --- str fct ---
-- ft_strchr ---> strchr searches for a specific character inside a string and returns a pointer to the first occurrence of that character.
-- str functions: the '\0' tells them when to stop
-- str → the null terminator controls the boundary
+```c
+#include "libft.h"
+```
 
-                         --- substr + strtrim ---
-- ft_substr asks: "Which part of the string do you want?".
-- ft_strtrim asks: "Which characters should I remove from the
-  two ends?"
+```sh
+cc -Wall -Wextra -Werror main.c -L. -lft
+```
 
-- How Strings Live in Memory (The Real Picture):
-When you write char (*s = "Hello");, this is what actually exists in memory:
+## Library description
 
-Index:    0     1     2     3     4     5
-Char:    'H'   'e'   'l'   'l'   'o'  '\0'
-Hex:     0x48  0x65  0x6C  0x6C  0x6F  0x00
-         ^                              ^
-         s points here          STOP SIGNAL
+`libft.a` is a static library made with `ar`. When a program is linked with it, only the functions it needs are copied in. All the prototypes are in `libft.h`.
 
-- A void * is a generic object pointer. It can hold the address of different object types.
+It has three parts:
 
-- malloc  → when you're immediately overwriting the memory
-  anyway (strcpy, memcpy)no point zeroing if you're filling it right away.
+- **Libc functions** — my versions of standard functions, same behavior, with the `ft_` prefix.
+- **Additional functions** — string, conversion and output functions.
+- **Linked lists** — functions for the `t_list` structure.
 
-- calloc  → when you need guaranteed zeros (arrays, structs,
- buffers) when you want safety against overflow in the multiplication.
+A few choices I made:
 
- - ft_itoa:   means integer to ASCII.
+- The libc functions act like the originals, even on `NULL`.
+- `ft_memmove` picks the copy direction so overlapping memory works.
+- `ft_calloc` returns a freeable pointer for a size of `0`, and `NULL` on overflow.
+- `ft_atoi`, `ft_itoa` and `ft_putnbr_fd` handle `INT_MIN`.
+- `ft_split` and `ft_lstmap` free everything if an allocation fails.
 
-some important Questios :
+## Functions
 
- --> Why int c and not char c?
-- Same reason as memset. Historical C ABI — char gets promoted to int in function calls. You cast it back to (char)c for the comparison to avoid sign issues with characters above 127.
+### Part 1 - Libc functions
+
+| Function | What it does |
+|---|---|
+| `ft_isalpha` | checks for a letter |
+| `ft_isdigit` | checks for a digit |
+| `ft_isalnum` | checks for a letter or digit |
+| `ft_isascii` | checks for an ASCII value |
+| `ft_isprint` | checks for a printable character |
+| `ft_toupper` | lowercase to uppercase |
+| `ft_tolower` | uppercase to lowercase |
+| `ft_strlen` | length of a string |
+| `ft_strlcpy` | copies a string with a size limit |
+| `ft_strlcat` | appends a string with a size limit |
+| `ft_strchr` | first occurrence of a character |
+| `ft_strrchr` | last occurrence of a character |
+| `ft_strncmp` | compares two strings up to `n` chars |
+| `ft_strnstr` | finds a substring in the first `len` chars |
+| `ft_strdup` | new copy of a string |
+| `ft_memset` | fills memory with a byte |
+| `ft_bzero` | fills memory with zeros |
+| `ft_memcpy` | copies memory |
+| `ft_memmove` | copies memory, even if it overlaps |
+| `ft_memchr` | finds a byte in memory |
+| `ft_memcmp` | compares memory |
+| `ft_calloc` | allocates zeroed memory |
+| `ft_atoi` | string to `int` |
+
+### Part 2 - Additional functions
+
+| Function | What it does |
+|---|---|
+| `ft_substr` | part of a string |
+| `ft_strjoin` | joins two strings |
+| `ft_strtrim` | removes chars from both ends |
+| `ft_split` | splits a string into an array |
+| `ft_itoa` | `int` to string |
+| `ft_strmapi` | new string from a function on each char |
+| `ft_striteri` | applies a function on each char |
+| `ft_putchar_fd` | writes a char to an fd |
+| `ft_putstr_fd` | writes a string to an fd |
+| `ft_putendl_fd` | writes a string and a newline to an fd |
+| `ft_putnbr_fd` | writes a number to an fd |
+
+### Part 3 - Linked lists
+
+| Function | What it does |
+|---|---|
+| `ft_lstnew` | creates a node |
+| `ft_lstadd_front` | adds a node at the start |
+| `ft_lstadd_back` | adds a node at the end |
+| `ft_lstsize` | counts the nodes |
+| `ft_lstlast` | returns the last node |
+| `ft_lstdelone` | frees one node |
+| `ft_lstclear` | frees the whole list |
+| `ft_lstiter` | applies a function to each node |
+| `ft_lstmap` | makes a new list from a function |
+
+## Resources
+
+- `man` pages, section 3
+- The 42 Norm
+- W3Schools, Stack Overflow, GeeksforGeeks and Google, for C concepts and examples
+- YouTube, for visual and deeper explanations
+- AI, to explore subjects in more depth.
