@@ -6,12 +6,11 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 10:18:22 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/19 14:48:01 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 00:48:11 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 void	ft_bzero(void *s, size_t n)
 {
@@ -26,32 +25,3 @@ void	ft_bzero(void *s, size_t n)
 		i++;
 	}
 }
-// int main ()
-//  {
-// 	char str[]= "hello world!";
-// 	int arr[]= {10, 55, -6, 17};
-// 	int nb = 42;
-// 	int *p = &nb;
-// 	void *px = &nb;
-// 	char c = 'A';
-// 	char *k = &c;
-// 	void *pl = &c;
-
-// 	ft_bzero(str, 5);
-// 	ft_bzero(arr, 5);
-// 	printf("str is: %s\n", str);
-// 	printf("arr is: %d %d\n", arr[0], arr[1]);
-// 	 printf("nb =  %p\n", &nb);
-// 	 printf("nb =  %p\n", (void *)p);
-// 	 printf("nb =  %p\n", px);
-// 	 printf("nb =  %d\n", nb);
-// 	 printf("nb =  %d\n", *p);
-// 	 printf("nb =  %d\n", *(int *)px);
-// 	 printf("nb =  %p\n", &c);
-// 	 printf("nb =  %p\n", k);
-// 	 printf("nb =  %p\n", pl);
-// 	 printf("nb =  %c\n", c);
-// 	 printf("nb =  %c\n", *k);
-// 	 printf("nb =  %c\n", *(char *)pl);
-
-// }

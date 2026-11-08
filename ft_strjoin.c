@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 19:03:32 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/06 18:46:01 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 00:39:12 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,10 +29,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	ft_strlcpy(str + ft_strlen(s1), s2, ft_strlen(s2) + 1);
 	return (str);
 }
-
-// int main()
-// {
-// 	char *res = ft_strjoin("ab", "cd ");
-// 	printf("%s", res);
-// 	free(res);
-// }

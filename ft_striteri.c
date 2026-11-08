@@ -6,17 +6,11 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 16:08:29 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/02 17:39:51 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 00:39:02 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-// void	my_ft(unsigned int i, char *c)
-// {
-// 	(void)i;
-// 	*c = '*';
-// }
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
@@ -31,11 +25,3 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 		i++;
 	}
 }
-
-// int main(void)
-// {
-// 	char s[] = "hmz";
-// 	ft_striteri(s, my_ft);
-// 	printf("%s\n", s);
-// 	return 0;
-// }

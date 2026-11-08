@@ -37,7 +37,6 @@ It has three parts:
 
 A few choices I made:
 
-- The libc functions act like the originals, even on `NULL`.
 - `ft_memmove` picks the copy direction so overlapping memory works.
 - `ft_calloc` returns a freeable pointer for a size of `0`, and `NULL` on overflow.
 - `ft_atoi`, `ft_itoa` and `ft_putnbr_fd` handle `INT_MIN`.

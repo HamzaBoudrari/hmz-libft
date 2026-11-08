@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 10:32:36 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/06 08:35:00 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 05:31:17 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,10 +57,3 @@ char	*ft_itoa(int n)
 	str[len] = i + '0';
 	return (str);
 }
-
-// int main()
-// {
-// 	char * res = ft_itoa(0);
-// 	printf("%s\n", res);
-// 	free(res);
-// }

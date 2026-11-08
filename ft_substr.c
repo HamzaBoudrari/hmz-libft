@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 19:01:56 by haboudra          #+#    #+#             */
-/*   Updated: 2026/10/28 11:16:59 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 00:39:25 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,10 +35,3 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	sub[i] = '\0';
 	return (sub);
 }
-
-// int main()
-// {
-// 	char *res = ft_substr("hamza", 9, 4);
-// 	printf("%s\n", res);
-// 	free(res);
-// }

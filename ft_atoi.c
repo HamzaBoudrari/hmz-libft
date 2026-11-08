@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 10:19:28 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/06 18:33:18 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 07:14:30 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *str)
 {
-	int	i;
-	int	s;
-	int	r;
+	int		i;
+	int		s;
+	long	r;
 
 	i = 0;
 	s = 1;
@@ -34,5 +34,5 @@ int	ft_atoi(const char *str)
 		r = r * 10 + (str[i] - '0');
 		i++;
 	}
-	return (r * s);
+	return ((int)(r * s));
 }

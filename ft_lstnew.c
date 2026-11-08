@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 08:58:56 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/05 10:20:31 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 00:36:56 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,15 +23,3 @@ t_list	*ft_lstnew(void *content)
 	node->next = NULL;
 	return (node);
 }
-
-// int main()
-// {
-// 	char *str = "Fsocity";
-// 	int n = 1337;
-// 	t_list *node1 = ft_lstnew(str);
-// 	t_list *node2 = ft_lstnew(&n);
-// 	printf("%s\n", (char *)node1->content);
-// 	printf("%d\n", *(int *)node2->content);
-// 	free(node1);
-// 	free(node2);
-//  }

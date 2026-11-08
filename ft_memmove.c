@@ -6,7 +6,7 @@
 /*   By: haboudra <haboudra@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 12:33:14 by haboudra          #+#    #+#             */
-/*   Updated: 2026/11/06 09:11:36 by haboudra         ###   ########.fr       */
+/*   Updated: 2026/11/08 00:37:06 by haboudra         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,11 +38,3 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
-
-// int main()
-// {
-// 	char d[10] = "hello";
-// 	char *s = NULL;
-// 	ft_memmove(d, s, 5);
-// 	printf("%s\n", d);
-// }
